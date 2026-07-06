@@ -127,15 +127,3 @@ Password: admin123
 | GET | `/api/analytics/summary` | Dashboard summary |
 | GET | `/api/analytics/revenue-trend` | Monthly revenue trend |
 | GET | `/api/analytics/top-customers` | Top customers |
-
-## Interview Talking Points
-
-- MySQL is used because invoice data is relational.
-- Invoice items are separated from invoices because one invoice can have many items.
-- Payments are separated from invoices because one invoice can have multiple payments.
-- Outstanding balance is calculated as invoice total minus total paid.
-- Transactions are used when creating invoices and recording payments.
-- JWT protects private API routes.
-- bcrypt stores passwords securely as hashes.
-- Dashboard KPIs are calculated using SQL aggregation.
-
